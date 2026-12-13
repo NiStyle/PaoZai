@@ -6,7 +6,7 @@ PaoZai is a two-person chat app where the messages are your voice. Pair once
 with a 6-digit code, then press the bubble at the bottom of the screen, speak,
 and let go. There are no groups, no feed and no strangers in it.
 
-![screenshot](screenshot.webp)
+<img src="screenshot.webp" alt="screenshot" width="400">
 
 ## What it does
 
