@@ -5,7 +5,7 @@
 泡仔是一个两个人的聊天软件，只是消息换成了声音：用 6 位数字码配对一次，之后按住屏幕底部的
 泡泡说话，说完松手。没有群聊，没有信息流，也没有陌生人。
 
-![screenshot](screenshot.webp)
+<img src="screenshot.webp" alt="screenshot" width="400">
 
 ## 能做什么
 
