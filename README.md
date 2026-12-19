@@ -65,8 +65,8 @@ PaoZai is designed so the server only relays data and cannot read your chats:
 - **Transport and server hardening.** Live messaging uses HTTPS/WSS (release
   builds trust only system CAs and ship no debug trust config). The server
   applies per-device and per-pair rate limits, validates envelope fields,
-  lengths and media types, caps each media file at 1 MB and each device at 200
-  sent messages per day. File downloads always go through an authenticated
+  lengths and media types, caps each media file at 1 MB.
+  File downloads always go through an authenticated
   server proxy rather than guessable direct object URLs.
 - **Logs and notifications stay quiet.** Logs, exceptions and notifications
   never include keys, safety codes, plaintext, message hashes, file names or
